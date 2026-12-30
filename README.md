@@ -2,11 +2,11 @@
 
 ## ``Version Française``
 
-CV en ligne bilingue français/anglais, conçu avec Bootstrap 5.3.9, une feuille de style CSS personnalisée et une icône créée avec CapCut.
+Mini-site de deux pages, une par langue, français/anglais, conçu avec Bootstrap 5.3.9 (barre de navigation avec menu burger, cartes des projets), une feuille de style CSS personnalisée et une icône créée avec CapCut. Les deux pages sont responsives, reliées par un lien de langue et déployées sur GitHub Pages en HTTPS.
 
 ## Présentation
 
-Ce CV met en avant mes créations et mon expérience dans le cadre du dossier professionnel de formation RNCP DWWA.
+Ce CV met en avant ma formation, mes créations et mon expérience dans le cadre du dossier professionnel de formation RNCP DWWA.
 
 Pour préserver la confidentialité de mes coordonnées, des boutons redirigent les visiteurs vers mes différents sites et mon adresse e-mail, afin de permettre les échanges.
 
@@ -33,6 +33,7 @@ cv-bilingue/
 
 ## Accès au CV
 
+- [Démo en ligne](https://rio0512.github.io/cv-bilingue/cv-fr.html)
 - [Version française](cv-fr.html)
 - [Version anglaise](cv-en.html)
 
@@ -46,16 +47,16 @@ Les coordonnées sont accessibles directement depuis les boutons de contact du C
 
 ## ``English version``
 
-Online bilingual CV English and French, built with Bootstrap 5.3.9, a custom CSS file and an icon created with CapCut. 
+A two-page mini-site, one page per language, English and french. I built it with Bootstrap 5.3.9 (navigation bar burger menu and project's cards), a custom CSS file and an icon created with CapCut. Both pages are responsive, linked by a language switch, and deployed on GitHub Pages over HTTPS.
 
 ## Overview
-
 This CV showscases my experience and my work as part of the professional portfolio for the RNCP DWWA training program.
 
 To protect the confidentiality and my personnal contact information, buttons redirect users to different websites and my email address, allowing them to get in touch.
+
 The HTML code was validated by the W3C Validator, and the CSS file by the CSS Validator. Lighthouse scores Accessibility and SEO are both 100%.
 
-## Technologies
+## Tech stack
 
 - HTML5
 - Bootstrap 5.3.9
@@ -76,6 +77,7 @@ cv-bilingue/
 
 ## Available versions
 
+- [Online demo](https://rio0512.github.io/cv-bilingue/cv-en.html)
 - [French Version ](cv-fr.html)
 - [English Version](cv-en.html)
 
