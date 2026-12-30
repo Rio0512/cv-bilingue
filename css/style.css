@@ -71,9 +71,11 @@ button:focus-visible {
     text-underline-offset: 4px;
 }
 
-main {
+/* Ajuste à 1rem=16px l'envoi de l'ancre*/
+section {
     scroll-margin-top: 1rem;
 }
+
 /* Mise en forme des sections avec padding, margin et box-shadow*/
 #profil .row {
     box-shadow: 0 4px 16px rgba(50 48 54 / 24%);
@@ -150,8 +152,15 @@ footer .btn-dark:focus-visible {
     background-color: var(--color-accent);
     border-color: var(--color-accent);
 }
+footer a {
+    color: var(--color-light);
+}
+footer a:hover {
+    color: var(--color-accent);
+}
 
-/*Douceur su rles animations pour les gens sensibles et adaptation en block dès qu'il y dépassement du contenu sur les écrans inférieurs à 768px*/
+/*Douceur sur les animations pour les gens sensibles et adaptation en block dès qu'il y dépassement du contenu
+ sur les écrans inférieurs à 768px*/
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
 
     .carte-projet {
